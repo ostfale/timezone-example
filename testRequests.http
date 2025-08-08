@@ -1,0 +1,22 @@
+### POST creates a new event in Central European Summer Time
+# curl -X POST -H "Content-Type: application/json" -d '{
+#  "name": "My Awesome Event",
+#  "eventTimestamp": "2025-07-21T10:00:00+02:00"
+#}' http://localhost:8080/events
+POST http://localhost:8080/events
+Content-Type: application/json
+
+{
+  "name": "My Awesome Event",
+  "eventTimestamp": "2025-07-21T10:00:00+02:00"
+}
+
+### GET request with a timezone
+
+# curl -H "X-Timezone: Europe/Paris" http://localhost:8080/events/local
+GET http://localhost:8080/events/local
+X-Timezone: Europe/Paris
+
+###
+
+
